@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: optimistic-rajesh-9cee2c9eb3-srv
+spec:
+  selector:
+    app: optimistic-rajesh-9cee2c9eb3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
